@@ -1,0 +1,43 @@
+body {
+    background-color: rgb(39, 39, 39);
+    text-align: center;
+    
+}
+
+#userInput {
+    width: 40%;
+    height: 10%;
+    font-size: 150%;
+    margin-top: 15%;
+    border-radius: 20px;
+}
+
+.positioner {
+    position:relative;
+    width: 40%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.item {
+    background-color: blue;
+    width: 100%;
+    border-radius: 20px;
+    
+}
+
+.taskName {
+    width: 70%;
+    display:inline-block;
+}
+
+.check {
+    width: 10%;
+    background-color: red;
+    display: inline-block;
+}
+
+.delete {
+    width: 10%;
+    display: inline-block;
+}
